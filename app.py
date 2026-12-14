@@ -9,8 +9,9 @@ def sub(a, b):
 def mul(a, b):
     return a * b
 
+if __name__ == "__main__":
+    result1 = add(10, 5)
+    result2 = sub(10, 5)
+    result3 = mul(10, 5)
 
-result1 = add(10, 5)
-result2 = sub(10, 5)
-
-print(result1, result2)
+    print(result1, result2, result3)

@@ -34,3 +34,21 @@ jobs:
         run:
          flake8 app.py 
 
+  
+  testing:
+   runs-on: ubuntu-latest
+
+
+   steps:
+    - name: Checkout code
+       uses: actions/checkout@v7
+
+    - name: Set up Python
+      uses: actions/setup-python@v7
+      with:
+        python-version: "3.14"
+
+
+    - name: Run tests
+      run: |
+        python -m unittest discover 
